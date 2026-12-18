@@ -31,4 +31,4 @@ suggesting compensation is an important area for further investigation.
 ## Author
 Chidiebere Okere
 
-Data Analyst | SQL | Power BI | Tableau | Excel | Data Visualization | Business Intelligence |IT Infrastructure Support Analyst
+Data Analyst | SQL | Power BI | Tableau | Excel | Data Visualization | Business Intelligence |Systems Analyst
